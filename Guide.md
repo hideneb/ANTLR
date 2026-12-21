@@ -151,7 +151,7 @@ The standard ANTLRWorks GUI does not have a built-in source-code metrics feature
 
 ## Step 6. Identify your specific problem
 
-- Which problem are you experiencing?
+Which problem are you experiencing?
 - Java.g cannot be opened or contains errors.
 - I cannot find the compilationUnit starting rule.
 - The Interpreter does not parse Java source code correctly.
