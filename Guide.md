@@ -1,3 +1,7 @@
+The problem may be related to the Java grammar, the ANTLRWorks Interpreter, or the debugger configuration. Also, Steps 9 and 10 require additional analysis logic that ANTLRWorks does not provide by default.
+
+I recommend testing each component separately before attempting to analyze Java source code.
+
 ## Step 1. Verify that the ANTLRWorks Interpreter works
 
 First, test ANTLRWorks using a simple grammar instead of the complex Java.g grammar.
